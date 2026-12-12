@@ -63,20 +63,20 @@ Claude Code의 Skill·MCP·Hook과 Amazon Bedrock Knowledge Base로 만들었다
 ## 처리 흐름
 
 ```mermaid
-flowchart LR
+flowchart TD
     F[습득 신고] --> I["Skill /intake<br>공개·비공개 분리"]
-    I --> DB[("장부<br>SQLite")]
     L[분실 신고] --> M["Skill /match<br>후보 검색·순위·확인 질문"]
-    DB --> M
     KB[("Knowledge Base<br>별칭·분류·규칙")] --> I
     KB --> M
+    I --> DB[("장부 (SQLite)")]
+    DB --> M
     M --> C{후보 있음?}
-    C -->|아니오| W[접수 상태로 대기<br>새 습득물 등록 시 재검색]
+    C -->|아니오| W["접수 상태로 대기<br>새 습득물 등록 시 재검색"]
     C -->|예| V["확인 답변<br>코드가 비공개 특징과 대조"]
     V -->|"통과하면 수령 코드"| A[관리자 승인]
     A --> R["Skill /return"]
     R --> H{Hook 검사}
-    H -->|통과| D[반환 완료<br>이후 후보에서 제외]
+    H -->|통과| D["반환 완료<br>이후 후보에서 제외"]
     H -->|차단| X[이유 표시]
 ```
 

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "lostfound": {
+      "command": "sh",
+      "args": ["hooks/py.sh", "mcp_server.py"]
+    }
+  }
+}

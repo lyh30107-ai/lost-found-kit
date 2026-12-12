@@ -1,0 +1,5 @@
+{
+  "bedrock_kb_id": "",
+  "aws_region": "us-east-1",
+  "kb_s3_prefix": "lostfound/"
+}

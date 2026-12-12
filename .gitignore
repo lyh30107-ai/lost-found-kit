@@ -1,0 +1,7 @@
+data/
+kit_config.json
+__pycache__/
+*.pyc
+.venv/
+.env
+.claude/settings.local.json

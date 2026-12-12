@@ -1,0 +1,14 @@
+[
+  {"description": "흰색 무선 이어폰 케이스를 주웠어요. 케이스 뒷면에 KH라고 각인되어 있습니다.", "place": "중도 2층 열람실", "found_date": "2026-12-09", "category": "이어폰", "color": "흰색", "public_desc": "흰색 무선 이어폰 충전 케이스", "secret_desc": "뒷면에 KH 각인", "secret_keywords": ["KH", "각인"]},
+  {"description": "검정 이어폰 케이스. 왼쪽 이어버드만 들어 있고 경첩이 깨져 있어요.", "place": "학생회관 1층 식당", "found_date": "2026-12-08", "category": "이어폰", "color": "검정", "public_desc": "검정 무선 이어폰 충전 케이스", "secret_desc": "왼쪽 이어버드만 들어 있음, 경첩이 깨짐", "secret_keywords": ["왼쪽", "이어버드", "경첩", "깨짐"]},
+  {"description": "갈색 반지갑입니다. 안에 영화표 두 장이 있고 동전 칸 지퍼가 고장 나 있습니다.", "place": "학관 2층 동아리방 앞", "found_date": "2026-12-10", "category": "지갑", "color": "갈색", "public_desc": "갈색 반지갑", "secret_desc": "안에 영화표 두 장, 동전 칸 지퍼 고장", "secret_keywords": ["영화표", "지퍼", "고장"]},
+  {"description": "회색 텀블러. 바닥에 고양이 스티커가 붙어 있어요.", "place": "1공 3층 강의실", "found_date": "2026-12-10", "category": "텀블러", "color": "회색", "public_desc": "회색 텀블러", "secret_desc": "바닥에 고양이 스티커", "secret_keywords": ["고양이", "스티커", "바닥"]},
+  {"description": "검정 장우산. 손잡이에 초록 테이프가 감겨 있습니다.", "place": "중앙도서관 입구 우산꽂이", "found_date": "2026-12-11", "category": "우산", "color": "검정", "public_desc": "검정 장우산", "secret_desc": "손잡이에 초록 테이프가 감겨 있음", "secret_keywords": ["손잡이", "초록", "테이프"]},
+  {"description": "흰색 충전기와 케이블. 케이블에 파란 케이블타이가 묶여 있어요.", "place": "제2공학관 4층 실습실", "found_date": "2026-12-09", "category": "충전기", "color": "흰색", "public_desc": "흰색 충전기와 케이블", "secret_desc": "케이블에 파란 케이블타이", "secret_keywords": ["파란", "케이블타이"]},
+  {"description": "파란 필통. 안에 샤프 세 자루와 수정테이프가 들어 있습니다.", "place": "인문관 201호", "found_date": "2026-12-10", "category": "필기구", "color": "파랑", "public_desc": "파란 필통", "secret_desc": "안에 샤프 세 자루와 수정테이프", "secret_keywords": ["샤프", "수정테이프"]},
+  {"description": "회색 후드티. 목 뒤 라벨에 '민서'라고 이름이 적혀 있어요.", "place": "체육관 탈의실", "found_date": "2026-12-07", "category": "의류", "color": "회색", "public_desc": "회색 후드티", "secret_desc": "목 뒤 라벨에 민서라고 적혀 있음", "secret_keywords": ["민서", "라벨"]},
+  {"description": "열쇠 두 개. 곰 인형 키링이 달려 있습니다.", "place": "학식 앞 벤치", "found_date": "2026-12-11", "category": "열쇠", "color": "은색", "public_desc": "열쇠 두 개", "secret_desc": "곰 인형 키링이 달려 있음", "secret_keywords": ["곰", "인형", "키링"]},
+  {"description": "검정 뿔테 안경. 왼쪽 다리에 흠집이 있고 갈색 안경집에 들어 있었어요.", "place": "도서관 3층", "found_date": "2026-12-09", "category": "안경", "color": "검정", "public_desc": "검정 뿔테 안경", "secret_desc": "왼쪽 다리에 흠집, 갈색 안경집에 들어 있음", "secret_keywords": ["흠집", "갈색", "안경집"]},
+  {"description": "회색 태블릿. 뒷면에 산 모양 스티커가 붙어 있습니다.", "place": "IT관 로비", "found_date": "2026-12-10", "category": "노트북·태블릿", "color": "회색", "public_desc": "회색 태블릿", "secret_desc": "뒷면에 산 모양 스티커", "secret_keywords": ["산", "스티커"]},
+  {"description": "학생증을 주웠습니다.", "place": "제2공학관 1층", "found_date": "2026-12-10", "category": "신분증·카드", "color": "", "public_desc": "학생증", "secret_desc": "", "secret_keywords": []}
+]

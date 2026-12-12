@@ -1,0 +1,15 @@
+[theme]
+base = "light"
+primaryColor = "#3B5BDB"
+backgroundColor = "#F5F6FA"
+secondaryBackgroundColor = "#ECEFF5"
+textColor = "#1F2430"
+
+[client]
+toolbarMode = "minimal"
+
+[browser]
+gatherUsageStats = false
+
+[server]
+headless = true

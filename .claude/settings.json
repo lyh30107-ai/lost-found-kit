@@ -1,0 +1,33 @@
+{
+  "enableAllProjectMcpServers": true,
+  "permissions": {
+    "allow": [
+      "mcp__lostfound__search_kb",
+      "mcp__lostfound__register_found",
+      "mcp__lostfound__register_lost",
+      "mcp__lostfound__search_candidates",
+      "mcp__lostfound__get_secret_features",
+      "mcp__lostfound__record_verification",
+      "mcp__lostfound__approve_return",
+      "mcp__lostfound__mark_returned",
+      "mcp__lostfound__get_history",
+      "mcp__lostfound__send_reply"
+    ]
+  },
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "mcp__lostfound__send_reply",
+        "hooks": [
+          {"type": "command", "command": "sh \"$CLAUDE_PROJECT_DIR/hooks/py.sh\" hooks/guard_reply.py"}
+        ]
+      },
+      {
+        "matcher": "mcp__lostfound__mark_returned",
+        "hooks": [
+          {"type": "command", "command": "sh \"$CLAUDE_PROJECT_DIR/hooks/py.sh\" hooks/guard_return.py"}
+        ]
+      }
+    ]
+  }
+}
